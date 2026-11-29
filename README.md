@@ -27,6 +27,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
 | [1021-remove-outermost-parentheses](https://github.com/YogeshGawande14/DSAdaily/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Stack
@@ -90,4 +91,9 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | ------- |
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
