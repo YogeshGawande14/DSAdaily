@@ -96,4 +96,8 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
