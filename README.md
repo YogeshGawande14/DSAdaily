@@ -1,4 +1,4 @@
-🔥 Yogesh's Java DSA Vault – 2–5 Problems Daily
+🔥 Yogesh's java DSA Vault – 2–5 Problems Daily
 Welcome to my personal DSA dojo. This repository is where I sharpen my coding skills by solving 2 to 5 Java-based DSA problems every single day. It’s not just about practice—it’s about building mastery, momentum, and resources that uplift my batch and prep me for top-tier interviews.
 🧠 Why This Vault Exists
 “Consistency isn’t a habit—it’s a weapon.”
@@ -6,7 +6,7 @@ Welcome to my personal DSA dojo. This repository is where I sharpen my coding sk
 This repo is my daily commitment to growth. Each solution is a step toward cracking SDE roles at Atlassian, Uber, Microsoft, and beyond. Every file is clean, commented, and crafted for fast revision and peer teaching.
 
 🗓 Daily Routine
-- 🔁 Solve 2–5 DSA problems daily
+- 🔁 Solve 2–5 DSA problems Daily
 - 🧠 Focus on Java for clarity, speed, and interview alignment
 - 📚 Platforms Used:
 - LeetCode
