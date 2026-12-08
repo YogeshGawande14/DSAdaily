@@ -28,6 +28,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | ------- |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
+| [0282-expression-add-operators](https://github.com/YogeshGawande14/DSAdaily/tree/master/0282-expression-add-operators) |
 | [1021-remove-outermost-parentheses](https://github.com/YogeshGawande14/DSAdaily/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Stack
@@ -78,6 +79,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0009-palindrome-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0070-climbing-stairs) |
+| [0282-expression-add-operators](https://github.com/YogeshGawande14/DSAdaily/tree/master/0282-expression-add-operators) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -100,4 +102,8 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0237-delete-node-in-a-linked-list) |
+## Backtracking
+|  |
+| ------- |
+| [0282-expression-add-operators](https://github.com/YogeshGawande14/DSAdaily/tree/master/0282-expression-add-operators) |
 <!---LeetCode Topics End-->
