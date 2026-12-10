@@ -101,9 +101,14 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0024-swap-nodes-in-pairs) |
 | [0237-delete-node-in-a-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0237-delete-node-in-a-linked-list) |
 ## Backtracking
 |  |
 | ------- |
 | [0282-expression-add-operators](https://github.com/YogeshGawande14/DSAdaily/tree/master/0282-expression-add-operators) |
+## Recursion
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
