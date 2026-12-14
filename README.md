@@ -52,6 +52,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
+| [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -96,6 +97,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
+| [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
 | ------- |
@@ -129,4 +131,8 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
