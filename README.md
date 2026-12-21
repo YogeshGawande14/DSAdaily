@@ -32,6 +32,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0282-expression-add-operators](https://github.com/YogeshGawande14/DSAdaily/tree/master/0282-expression-add-operators) |
 | [1021-remove-outermost-parentheses](https://github.com/YogeshGawande14/DSAdaily/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/YogeshGawande14/DSAdaily/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Stack
 |  |
 | ------- |
@@ -87,6 +88,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0070-climbing-stairs) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/YogeshGawande14/DSAdaily/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Memoization
 |  |
 | ------- |
