@@ -67,6 +67,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/YogeshGawande14/DSAdaily/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -137,4 +138,8 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/YogeshGawande14/DSAdaily/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
