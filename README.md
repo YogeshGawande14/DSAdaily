@@ -53,6 +53,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
+| [0454-4sum-ii](https://github.com/YogeshGawande14/DSAdaily/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
 |  |
@@ -100,6 +101,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
+| [0454-4sum-ii](https://github.com/YogeshGawande14/DSAdaily/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
