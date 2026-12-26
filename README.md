@@ -28,6 +28,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | ------- |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0151-reverse-words-in-a-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
 | [0282-expression-add-operators](https://github.com/YogeshGawande14/DSAdaily/tree/master/0282-expression-add-operators) |
 | [1021-remove-outermost-parentheses](https://github.com/YogeshGawande14/DSAdaily/tree/master/1021-remove-outermost-parentheses) |
@@ -60,6 +61,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0151-reverse-words-in-a-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
