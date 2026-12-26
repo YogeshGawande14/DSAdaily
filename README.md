@@ -53,6 +53,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0454-4sum-ii](https://github.com/YogeshGawande14/DSAdaily/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
@@ -70,6 +71,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | ------- |
 | [0191-number-of-1-bits](https://github.com/YogeshGawande14/DSAdaily/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -101,6 +103,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/YogeshGawande14/DSAdaily/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/YogeshGawande14/DSAdaily/tree/master/0242-valid-anagram) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0454-4sum-ii](https://github.com/YogeshGawande14/DSAdaily/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/YogeshGawande14/DSAdaily/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
@@ -144,4 +147,8 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/YogeshGawande14/DSAdaily/tree/master/0191-number-of-1-bits) |
+## Trie
+|  |
+| ------- |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 <!---LeetCode Topics End-->
