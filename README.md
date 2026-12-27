@@ -64,6 +64,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/YogeshGawande14/DSAdaily/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
+| [0876-middle-of-the-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -119,6 +120,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | [0024-swap-nodes-in-pairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0237-delete-node-in-a-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0876-middle-of-the-linked-list) |
 ## Backtracking
 |  |
 | ------- |
