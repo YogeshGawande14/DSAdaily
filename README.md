@@ -117,6 +117,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0024-swap-nodes-in-pairs) |
+| [0206-reverse-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0237-delete-node-in-a-linked-list) |
 ## Backtracking
 |  |
@@ -126,6 +127,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0024-swap-nodes-in-pairs) |
+| [0206-reverse-linked-list](https://github.com/YogeshGawande14/DSAdaily/tree/master/0206-reverse-linked-list) |
 ## String Matching
 |  |
 | ------- |
