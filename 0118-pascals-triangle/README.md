@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/pascals-triangle">118. Pascal's Triangle</a></h2><h3>Easy</h3><hr><p>You are given an integer <code>numRows</code>.</p>
+<h2><a href="https://leetcode.com/problems/pascals-triangle/?envType=problem-list-v2&envId=dtj4lmzt">118. Pascal's Triangle</a></h2><h3>Easy</h3><hr><p>You are given an integer <code>numRows</code>.</p>
 
 <p>Return the first <code>numRows</code> of <strong>Pascal&#39;s triangle</strong>.</p>
 
