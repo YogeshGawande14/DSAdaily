@@ -54,6 +54,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 | ------- |
 | [0001-two-sum](https://github.com/YogeshGawande14/DSAdaily/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0033-search-in-rotated-sorted-array) |
+| [0118-pascals-triangle](https://github.com/YogeshGawande14/DSAdaily/tree/master/0118-pascals-triangle) |
 | [0287-find-the-duplicate-number](https://github.com/YogeshGawande14/DSAdaily/tree/master/0287-find-the-duplicate-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/YogeshGawande14/DSAdaily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0454-4sum-ii](https://github.com/YogeshGawande14/DSAdaily/tree/master/0454-4sum-ii) |
@@ -96,6 +97,7 @@ This repo is my daily commitment to growth. Each solution is a step toward crack
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/YogeshGawande14/DSAdaily/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/YogeshGawande14/DSAdaily/tree/master/0118-pascals-triangle) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/YogeshGawande14/DSAdaily/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Memoization
 |  |
